@@ -324,7 +324,7 @@ export async function launchAndTest(
 	let cleanupCalled = false;
 
 	debug(`Launched process with PID ${pid}, waiting for it to be ready...`);
-	// eslint-disable-next-line no-async-promise-executor
+	// oxlint-disable-next-line no-async-promise-executor
 	await new Promise<void>(async (resolve, reject) => {
 		function cleanup(reason: unknown) {
 			if (cleanupCalled) {

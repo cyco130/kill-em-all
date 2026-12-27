@@ -3,7 +3,7 @@ sideEffectsCache: false
 linkWorkspacePackages: true
 
 minimumReleaseAgeExclude:
-  - "@cyco130/eslint-config"
+  - "@cyco130/oxlint-config"
 
 packages:
   - packages/*
@@ -11,7 +11,6 @@ packages:
 
 allowBuilds:
   esbuild: true
-  unrs-resolver: true
 
 permissions:
   tsdown:
