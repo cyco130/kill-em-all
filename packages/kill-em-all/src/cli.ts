@@ -4,7 +4,7 @@ import { killEmAll, type KillEmAllOptions } from "./index.ts";
 const args = process.argv.slice(2);
 
 function printUsageAndExit(code: number): never {
-	// eslint-disable-next-line no-console
+	// oxlint-disable-next-line no-console
 	console.log(
 		`Usage: kill-em-all <pid> [--signal <signal>] [--timeout <ms>] [--[no-]force-kill-after-timeout] [--force-kill-timeout <ms>]`,
 	);
